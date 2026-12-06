@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A tiny two-operation calculator built to demonstrate GitHub, Docker, CI/CD, and Vercel." />
+    <title>Two-Step Calculator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">Tiny project · complete pipeline</p>
+        <h1 id="page-title">Two-Step<br />Calculator</h1>
+        <p class="lede">Add or multiply two numbers. Small on purpose, so the deployment story stays clear.</p>
+        <ul class="stack" aria-label="Project technologies">
+          <li>HTML / CSS / JavaScript</li>
+          <li>Docker + Nginx</li>
+          <li>GitHub Actions</li>
+          <li>Vercel hosting</li>
+        </ul>
+      </section>
+
+      <section class="calculator" aria-labelledby="calculator-title">
+        <div class="card-heading">
+          <div>
+            <p class="step">Try it</p>
+            <h2 id="calculator-title">Choose a calculation</h2>
+          </div>
+          <span class="status">Live</span>
+        </div>
+
+        <form id="calculator-form">
+          <label for="first-number">First number</label>
+          <input id="first-number" name="first-number" type="number" step="any" value="8" required />
+
+          <label for="second-number">Second number</label>
+          <input id="second-number" name="second-number" type="number" step="any" value="4" required />
+
+          <fieldset>
+            <legend>Operation</legend>
+            <div class="operations">
+              <label class="operation">
+                <input type="radio" name="operation" value="add" checked />
+                <span>Add <b>+</b></span>
+              </label>
+              <label class="operation">
+                <input type="radio" name="operation" value="multiply" />
+                <span>Multiply <b>×</b></span>
+              </label>
+            </div>
+          </fieldset>
+
+          <button type="submit">Calculate</button>
+        </form>
+
+        <output id="result" aria-live="polite">
+          <span>Result</span>
+          <strong>12</strong>
+        </output>
+      </section>
+    </main>
+    <script src="calculator.js"></script>
+  </body>
+</html>
