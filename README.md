@@ -2,6 +2,10 @@
 
 A deliberately small website that adds or multiplies two numbers. The application is simple; the project demonstrates the full software delivery path: source control, automated testing, containerization, and deployment.
 
+## Live application
+
+The production calculator is available at [mini-calculator-devops.vercel.app](https://mini-calculator-devops.vercel.app/).
+
 ## What each part means
 
 - **GitHub** stores the source code and its history online.
